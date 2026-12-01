@@ -1,0 +1,68 @@
+---
+layout: portfolio
+title: Falling births and Macao’s schools
+author_name: XU ZHAOHENG
+contribution: "I worked on RQ3 school-type resource analysis and the pre-primary cohort scenario. My work included evaluating the cohort model against two simple baselines and documenting the assumptions behind the scenario."
+---
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">CISC7204 / Class L / Team 05</p>
+    <h1>Falling births and<br>Macao’s schools</h1>
+    <p class="lede">When do smaller birth cohorts show up in school enrolment, and how did spending and staffing change as the mix of pupils shifted?</p>
+    <div class="actions">
+      <a class="button" href="https://github.com/aungminnkhant94/cisc7204-team05-macao-education">Project repository</a>
+      <a class="button secondary" href="https://github.com/aungminnkhant94/cisc7204-team05-macao-education/releases/tag/team05-final-2026-11-26">Technical demo</a>
+    </div>
+    <dl class="metrics">
+      <div><dt>Pre-primary enrolment decline since 2019/20</dt><dd>28.6%</dd></div>
+      <div><dt>Pre-primary annual-change correlation, 12 pairs</dt><dd>+0.768</dd></div>
+      <div><dt>Cohort model mean absolute error, in pupils</dt><dd>279</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section aria-labelledby="about">
+    <p class="eyebrow">Portfolio</p>
+    <h2 id="about">About{% if page.author_name != '' %} {{ page.author_name | escape }}{% endif %}</h2>
+    <p>I am a data science student interested in how statistical analysis can support education planning. This project was completed with Class L, Team 05, in CISC7204 Data Science and Data Visualization.</p>
+    {% if page.contribution != '' %}<p>{{ page.contribution | escape }}</p>{% endif %}
+    <p class="skills"><strong>Technical skills</strong> <span>Python and Jupyter</span><span>Exploratory analysis</span><span>HHI and resource indicators</span><span>Forecast backtesting</span><span>Data visualization</span></p>
+  </section>
+
+  <section aria-labelledby="findings">
+    <p class="eyebrow">Completed team analysis</p>
+    <h2 id="findings">Where the change appeared</h2>
+    <p>Pre-primary enrolment fell from 19,265 in 2019/20 to 13,756 in 2025/26. Secondary enrolment continued growing through 2025/26. Breaking the system total into stages makes this divergence visible.</p>
+
+    <figure>
+      <a href="{{ '/assets/01_enrolment_by_stage.png' | relative_url }}"><img src="{{ '/assets/01_enrolment_by_stage.png' | relative_url }}" alt="Stage enrolment and recorded births. Pre-primary enrolment retreats from its 2019/20 peak while secondary enrolment rises through 2025/26."></a>
+      <figcaption>Recorded births use calendar years. Enrolment uses school years, labelled by their starting year. Chart by Class L, Team 05.</figcaption>
+    </figure>
+
+    <div class="findings-grid">
+      <article><h3>Cohort timing</h3><p>At a three-year reference lag, the pre-primary annual-change correlation was +0.768 across 12 pairs. The secondary comparison had four level pairs, so its timing is provisional.</p></article>
+      <article><h3>Spending and enrolment</h3><p>Nominal expenditure and enrolment had a level correlation of +0.871 over 15 years. The annual-change correlation was −0.244 over 14 changes. The higher level coefficient can reflect common trends.</p></article>
+      <article><h3>School-type resources</h3><p>Pre-primary pupil HHI fell from 7,476 to 7,026 between 2021/22 and 2025/26, indicating a more even distribution across the four published school types. Counts are available by type and stage. Individual-school concentration remains open.</p></article>
+      <article><h3>Planning scenario</h3><p>Across eight one-year pre-primary tests, the cohort model’s mean absolute error was 279 pupils. Extending the last annual change gave 517, and carrying the last count forward gave 791. Forward scenarios depend on the historical calibration and on how future enrolment responds to recorded births.</p></article>
+    </div>
+
+    <figure class="second">
+      <a href="{{ '/assets/03_funding_and_enrolment.png' | relative_url }}"><img src="{{ '/assets/03_funding_and_enrolment.png' | relative_url }}" alt="Indexed nominal spending and enrolment tend to rise over time. A separate scatter plot of their annual changes shows a small negative correlation."></a>
+      <figcaption>Spending is nominal and uses calendar years 2010–2024, matched to the start of each school year. Chart by Class L, Team 05.</figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="reproduce">
+    <p class="eyebrow">Methods and data</p>
+    <h2 id="reproduce">Reproduce the results</h2>
+    <p>The notebook uses aggregate statistics from Macao’s Statistics and Census Service, Education and Youth Development Bureau, and public statistical catalogues. It joins annual measures on the school-year start, matches recorded birth cohorts to entry ages of 3, 6 and 12, and checks year-to-year changes alongside levels.</p>
+    <p>The records describe populations and school-type totals. Migration, participation and individual school choices can influence enrolment. The spending comparison uses nominal MOP.</p>
+    <div class="actions">
+      <a class="text-link" href="https://github.com/aungminnkhant94/cisc7204-team05-macao-education#run-the-notebook">Run the notebook</a>
+      <a class="text-link" href="https://github.com/aungminnkhant94/cisc7204-team05-macao-education/blob/main/DATA-DICTIONARY.md">Read the data dictionary</a>
+      <a class="text-link" href="https://github.com/aungminnkhant94/cisc7204-team05-macao-education#data-and-sources">Check the data sources</a>
+    </div>
+  </section>
+</main>
