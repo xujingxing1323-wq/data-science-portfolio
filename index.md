@@ -71,4 +71,17 @@ contribution: "I worked on RQ3 school-type resource analysis and the pre-primary
       <a class="text-link" href="https://github.com/aungminnkhant94/cisc7204-team05-macao-education#data-and-sources">Check the data sources</a>
     </div>
   </section>
+  <section aria-labelledby="coursework">
+    <h2 id="coursework">Selected coursework</h2>
+    <div class="findings-grid">
+      <article>
+        <h3><a href="https://github.com/xujingxing1323-wq/cisc7204-assignment-01">Assignment 01 · King County housing prices</a></h3>
+        <p>Exploratory plots and a comparison of linear, polynomial and Ridge regression results.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/xujingxing1323-wq/cisc7204-assignment-02">Assignment 02 · Automobile sales during recessions</a></h3>
+        <p>A vehicle-type comparison and a Plotly Dash dashboard with annual and recession views.</p>
+      </article>
+    </div>
+  </section>
 </main>
