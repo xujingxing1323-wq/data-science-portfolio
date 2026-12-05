@@ -54,6 +54,11 @@ contribution: "I worked on RQ3 school-type resource analysis and the pre-primary
     </figure>
   </section>
 
+  <section aria-labelledby="planning">
+    <h2 id="planning">What this means for planning</h2>
+    <p><strong>Plan school places and staffing by education stage.</strong> Pre-primary enrolment fell while secondary enrolment rose, so a system-wide total can hide where demand is changing. Use the birth-cohort estimates to test different capacity scenarios, then check them against updated enrolment and school-level staffing records before reallocating resources.</p>
+  </section>
+
   <section aria-labelledby="reproduce">
     <p class="eyebrow">Methods and data</p>
     <h2 id="reproduce">Reproduce the results</h2>
